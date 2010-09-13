@@ -1,3 +1,4 @@
-* "ohloh project page":https://www.ohloh.net/p/sourcerer-project
+* "project metrics from ohloh":https://www.ohloh.net/p/sourcerer-project
 
 <script type="text/javascript" src="http://www.ohloh.net/p/441737/widgets/project_cocomo.js"></script>
+<script type="text/javascript" src="http://www.ohloh.net/p/441737/widgets/project_factoids.js"></script>
