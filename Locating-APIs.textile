@@ -1,6 +1,6 @@
 The codesearch module in Sourcerer has a tool that allows evaluation of retrieval schemes for locating APIs. This page lists the resources that are used to run a evaluation.
 
-A paper titled "Evaluation of Retrieval Schemes to Locate API Usage Examples in Code Repositories" has been submitted to the MSR2010 conference.  Here are pointers to the entire dataset used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study.
+A paper titled "Evaluation of Retrieval Schemes to Locate API Usage Examples in Code Repositories" has been submitted to the MSR2010 conference.  Here are pointers to the entire dataset used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. The files used for MSR2010 paper is located in the following folder in this repository: ["(Link)":http://github.com/sourcerer/Sourcerer/tree/master/research/msr2010/]. Given below are links to individual files, and information on other resources.
 
 h3. Candidate Queries and the Oracle
 
@@ -9,8 +9,11 @@ h3. Candidate Queries and the Oracle
 h3. Evaluation Data
 
 * Two files in TREC format were produced that store the information on ranked hits for each query, and relevance judgement made for each result. 
-** Ranking List
-** Judgement
+** Ranking List ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/ranking.txt]
+** Follows the format: (query_id, <unused>, document_id, rank, score, scheme_id)
+** Judgement ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/judgement.txt]
+** Follows the format: (query_id, <unused>, document_id, relevancy)
+** Evaluation Results generated using Galagosearch's evaluation tool ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/eval_results.txt]
 
 h3. Repository information
 
