@@ -1,27 +1,28 @@
 The codesearch module in Sourcerer has a tool that allows evaluation of retrieval schemes for locating APIs. This page lists the resources that are used to run the evaluation.
 
-A paper titled “Leveraging Usage Similarity for Effective Retrieval of Examples in Code Repositories” will appear in FSE2010 conference. Here are pointers to the entire data set used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. The files used for FSE2010 paper is located in the following folder in this repository: (["Link":http://github.com/sourcerer/Sourcerer/tree/master/research/api-location/]). Given below are links to individual files, and information on other resources.
+A paper titled “Leveraging Usage Similarity for Effective Retrieval of Examples in Code Repositories” will appear in FSE2010 conference. Here are pointers to the entire data set used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. The files used for FSE2010 paper is located in the following folder in this repository: (["Link":http://github.com/sourcerer/Sourcerer/tree/master/research/api-location/FSE2010_data/]). Given below are links to individual files, and information on other resources.
+
 
 h4. Also see..
 * "Sourcerer API Search (SAS)":sas uses the retrieval schemes mentioned above, and uses the snippet generation technique mentioned in the FSE paper
 
 h3. Candidate Queries and the Oracle
 
-* A list of 20 queries and the solutions used to make relevancy judgement.  ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/candidate_oracle.txt]
+* A list of 20 queries and the solutions used to make relevancy judgement.  ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
 
 h3. Evaluation Data
 
 * Two files in TREC format were produced that store the information on ranked hits for each query, and relevance judgement made for each result. 
-** Ranking List ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/ranking.txt]
+** Ranking List ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
 *** Follows the format: (query_id, &lt;unused&gt;, document_id, rank, score, scheme_id)
-** Judgement ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/judgement.txt]
+** Judgement ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
 *** Follows the format: (query_id, &lt;unused&gt;, document_id, relevancy)
-** Evaluation Results generated using ["Galagosearch":http://www.galagosearch.org/]'s ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/eval_results.txt]
+** Evaluation Results generated using ["Galagosearch":http://www.galagosearch.org/]'s ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
 
 h3. Repository information
 
 The repository was created using the Jars from plugins folder of standard installation of Eclipse V3.5.1
-* list of all jars used to populate the repository. ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/eclipse_jars.txt]
+* list of all jars used to populate the repository. ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
 
 h3. Tools used:
 * Sourcerer Feature Extractor
