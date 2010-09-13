@@ -4,8 +4,7 @@ The codesearch module in Sourcerer consists of a code search application (named 
 
 A running version of SAS that searches java source code from the Eclipse framework is available for use. Check out the running "Prototype":http://kathmandu.ics.uci.edu:8080/apifind/.
 
-Please note that the search server and the application is running on a somewhat low resource machine, thus some queries might take few seconds to run. Here are some sample queries you can try:
-
+Here are some sample queries you can try:
 * open url in browser
 * track mouse
 * open file in editor
@@ -22,5 +21,8 @@ h4. few more videos
 * "Using APIs to filter the results":http://www.screencast.com/t/MDJjYjIyYmQ
 * "Using Word Cloud to Reformulate the Query":http://www.screencast.com/t/MjUzOTY2MmEt
 
+h3. Notes
 
-The source code for SAS is available "here":http://github.com/sourcerer/Sourcerer/tree/master/infrastructure/apps/codesearch/src/edu/uci/ics/sourcerer/scs/
+* Please note that the search server and the application is running on a somewhat low resource machine, thus some queries might take few seconds to run. Also, the respository that SAS is connected to has source code from Eclipse Framework only at the moment. So, queries about other lbraries/frameworks won't work. We're planning to connect SAS to a bigger respository soon.
+
+* The source code for SAS is available "here":http://github.com/sourcerer/Sourcerer/tree/master/infrastructure/apps/codesearch/src/edu/uci/ics/sourcerer/scs/
