@@ -30,3 +30,7 @@ STEP 8: Index, second pass (full index)
 
 * Required Services: DB, File Server, Solr server serving index from first pass. Similarity Server
 * refer to http://github.com/sourcerer/Sourcerer/raw/master/infrastructure/services/solr-config/deployment-base/README.txt
+
+STEP 9: Run search server (Solr) serving second pass index
+
+STEP 10: Deploy and run one of the code search tool that confirms to the index schema served by the search server
