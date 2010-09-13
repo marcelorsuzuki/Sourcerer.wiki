@@ -8,21 +8,21 @@ h4. Also see..
 
 h3. Candidate Queries and the Oracle
 
-* A list of 20 queries and the solutions used to make relevancy judgement.  ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
+* A list of 20 queries and the solutions used to make relevancy judgement.  ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/candidate_oracle.txt]
 
 h3. Evaluation Data
 
 * Two files in TREC format were produced that store the information on ranked hits for each query, and relevance judgement made for each result. 
-** Ranking List ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
+** Ranking List ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/ranking.txt]
 *** Follows the format: (query_id, &lt;unused&gt;, document_id, rank, score, scheme_id)
-** Judgement ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
+** Judgement ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/judgement.txt]
 *** Follows the format: (query_id, &lt;unused&gt;, document_id, relevancy)
-** Evaluation Results generated using ["Galagosearch":http://www.galagosearch.org/]'s ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
+** Evaluation Results generated using ["Galagosearch":http://www.galagosearch.org/]'s ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/eval_results.txt]
 
 h3. Repository information
 
 The repository was created using the Jars from plugins folder of standard installation of Eclipse V3.5.1
-* list of all jars used to populate the repository. ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/]
+* list of all jars used to populate the repository. ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/FSE2010_data/eclipse_jars.txt]
 
 h3. Tools used:
 * Sourcerer Feature Extractor
