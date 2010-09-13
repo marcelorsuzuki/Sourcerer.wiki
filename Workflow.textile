@@ -10,24 +10,16 @@ STEP 3: Run fact extractor
 
 STEP 4: Run DB Importer
 
-
 STEP 5: Usage Calculation
 
 * Required Services: DB
 
 * TODO
-
 * run run-usage-writer.sh
-* reads two files from above and produces:
-    usage.txt  - list of entity ids and fqn_ids that entities use
-    fqns.txt   - list of fqns and fqn ids
-
 * also, create 
     popular-fqn.txt  - list of highly ised fqns, to be used as 'stop-words' (ie exclude them while computing similarity)
 
-
 STEP 6: Compute Similarity Data Model
-
 
 STEP 7: Index, first pass just usage fields
 
@@ -37,4 +29,4 @@ STEP 7: Index, first pass just usage fields
 STEP 8: Index, second pass (full index)
 
 * Required Services: DB, File Server, Solr server serving index from first pass. Similarity Server
-* refer to Sourcerer/infrastructure/services/solr-config/deployment-base/README.txt
+* refer to http://github.com/sourcerer/Sourcerer/raw/master/infrastructure/services/solr-config/deployment-base/README.txt
