@@ -4,7 +4,7 @@ A paper titled "Evaluation of Retrieval Schemes to Locate API Usage Examples in 
 
 h3. Candidate Queries and the Oracle
 
-* A list of 20 queries and the solutions used to make relevancy judgement
+* A list of 20 queries and the solutions used to make relevancy judgement.  ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/candidate_oracle.txt]
 
 h3. Evaluation Data
 
