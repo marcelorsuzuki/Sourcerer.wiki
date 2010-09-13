@@ -1,6 +1,6 @@
 The codesearch module in Sourcerer has a tool that allows evaluation of retrieval schemes for locating APIs. This page lists the resources that are used to run the evaluation.
 
-A paper titled "*Evaluation of Retrieval Schemes to Locate API Usage Examples in Code Repositories*" has been submitted to the ["MSR2010":http://msr.uwaterloo.ca/msr2010/index.html] conference.  Here are pointers to the entire dataset used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. The files used for MSR2010 paper is located in the following folder in this repository: ["(Link)":http://github.com/sourcerer/Sourcerer/tree/master/research/msr2010/]. Given below are links to individual files, and information on other resources.
+We are preparing a research paper that demonstrates how using usage information increases retrieval effectiveness. Here are pointers to the entire dataset used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. Given below are links to individual files, and information on other resources.
 
 h3. Candidate Queries and the Oracle
 
