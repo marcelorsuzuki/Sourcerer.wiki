@@ -1,3 +1,7 @@
 Sourcerer API Search - A search interface to find API Usage Examples
 
-Check out the "Prototype":http://kathmandu.ics.uci.edu:8080/apifind/
+The codesearch module in Sourcerer consists of a code search application (named Sourcerer API Search, or SAS in short) that is designed to find API usage examples in code repositories. API usage examples are code snippets that demonstrate how relevant APIs are used to solve certain programming tasks. SAS allows users to find API usage examples using queries consisting of natural language terms. Hence, developers can look for APIs that they donot know or do not exactly remember.
+
+A running version of SAS that searches java source code from the Eclipse framework is available for use. Check out the running "Prototype":http://kathmandu.ics.uci.edu:8080/apifind/.
+
+The source code for SAS is available "here":http://github.com/sourcerer/Sourcerer/tree/master/infrastructure/apps/codesearch/src/edu/uci/ics/sourcerer/scs/
