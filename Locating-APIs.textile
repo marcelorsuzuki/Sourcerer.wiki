@@ -32,3 +32,6 @@ h3. Tools used:
 ** Snippet generator and Evaluation tool
 * ["Galagosearch":http://www.galagosearch.org/]'s ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool for calculating metrics
 * R (to generate plot/statistical results)
+
+h3. Related
+* "Sourcerer API Search (SAS)":sas uses the retrieval schemes mentioned above, and uses the snippet generation technique mentioned in the MSR paper
