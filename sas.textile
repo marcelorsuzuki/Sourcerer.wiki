@@ -11,7 +11,7 @@ Please note that the search server and the application is running on a somewhat 
 * open file in editor
 * get shared image
 
-Please refer to this list:http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/candidate_oracle.txt for a more exhaustive sample queries.
+Please refer to this "list":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/candidate_oracle.txt for a more exhaustive sample queries.
 
 
 The source code for SAS is available "here":http://github.com/sourcerer/Sourcerer/tree/master/infrastructure/apps/codesearch/src/edu/uci/ics/sourcerer/scs/
