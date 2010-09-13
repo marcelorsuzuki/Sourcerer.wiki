@@ -10,9 +10,9 @@ h3. Evaluation Data
 
 * Two files in TREC format were produced that store the information on ranked hits for each query, and relevance judgement made for each result. 
 ** Ranking List ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/ranking.txt]
-** Follows the format: (query_id, <unused>, document_id, rank, score, scheme_id)
+*** Follows the format: (query_id, <unused>, document_id, rank, score, scheme_id)
 ** Judgement ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/judgement.txt]
-** Follows the format: (query_id, <unused>, document_id, relevancy)
+*** Follows the format: (query_id, <unused>, document_id, relevancy)
 ** Evaluation Results generated using Galagosearch's evaluation tool ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/eval_results.txt]
 
 h3. Repository information
