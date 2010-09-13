@@ -1,0 +1,3 @@
+Sourcerer API Search - A search interface to find API Usage Examples
+
+Try out the prototype: http://kathmandu.ics.uci.edu:8080/apifind/
