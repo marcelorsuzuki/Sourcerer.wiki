@@ -1,6 +1,6 @@
 The codesearch module in Sourcerer has a tool that allows evaluation of retrieval schemes for locating APIs. This page lists the resources that are used to run a evaluation.
 
-A paper titled "Evaluation of Retrieval Schemes to Locate API Usage Examples in Code Repositories" has been submitted to the MSR2010 conference.  Here are pointers to the entire dataset used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. The files used for MSR2010 paper is located in the following folder in this repository: ["(Link)":http://github.com/sourcerer/Sourcerer/tree/master/research/msr2010/]. Given below are links to individual files, and information on other resources.
+A paper titled "*Evaluation of Retrieval Schemes to Locate API Usage Examples in Code Repositories*" has been submitted to the ["MSR2010":http://msr.uwaterloo.ca/msr2010/index.html] conference.  Here are pointers to the entire dataset used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. The files used for MSR2010 paper is located in the following folder in this repository: ["(Link)":http://github.com/sourcerer/Sourcerer/tree/master/research/msr2010/]. Given below are links to individual files, and information on other resources.
 
 h3. Candidate Queries and the Oracle
 
@@ -18,16 +18,17 @@ h3. Evaluation Data
 h3. Repository information
 
 The repository was created using the Jars from plugins folder of standard installation of Eclipse V3.5.1
-* list of all jars used to populate the repository
+* list of all jars used to populate the repository. ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/eclipse_jars.txt]
 
 h3. Tools used:
 * Sourcerer Feature Extractor
 * Sourcerer's Index Creator
 * Sourcerer's Usage Calculator and Similarity Calculator to generate Hamming Distance and Tanimoto Coefficient based similarity information
+* Services
+** Sourcerer File Repository Service
+** SourcererDB
 * Sourcerer Code Search 
 ** Search Adapter
 ** Snippet generator and Evaluation tool
-* Galagosearch's evaluation tool for calculating metrics
-* R Scripts to generate plots/data
-
-(under construction, please check back soon)
+* ["Galagosearch's":http://www.galagosearch.org/] ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool for calculating metrics
+* R (to generate plot/statistical results)
