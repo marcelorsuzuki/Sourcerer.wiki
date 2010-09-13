@@ -1,4 +1,4 @@
-Sourcerer API Search - A search interface to find API Usage Examples
+h3. Sourcerer API Search - A search interface to find API Usage Examples
 
 The codesearch module in Sourcerer consists of a code search application (named Sourcerer API Search, or SAS in short) that is designed to find API usage examples in code repositories. API usage examples are code snippets that demonstrate how relevant APIs are used to solve certain programming tasks. SAS allows users to find API usage examples using queries consisting of natural language terms. Hence, developers can look for APIs that they donot know or do not exactly remember.
 
