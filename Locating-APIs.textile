@@ -13,7 +13,7 @@ h3. Evaluation Data
 *** Follows the format: (query_id, <unused>, document_id, rank, score, scheme_id)
 ** Judgement ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/judgement.txt]
 *** Follows the format: (query_id, <unused>, document_id, relevancy)
-** Evaluation Results generated using Galagosearch's evaluation tool ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/eval_results.txt]
+** Evaluation Results generated using ["Galagosearch":http://www.galagosearch.org/]'s ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/eval_results.txt]
 
 h3. Repository information
 
@@ -30,5 +30,5 @@ h3. Tools used:
 * Sourcerer Code Search 
 ** Search Adapter
 ** Snippet generator and Evaluation tool
-* ["Galagosearch's":http://www.galagosearch.org/] ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool for calculating metrics
+* ["Galagosearch":http://www.galagosearch.org/]'s ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool for calculating metrics
 * R (to generate plot/statistical results)
