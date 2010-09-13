@@ -2,18 +2,22 @@ The codesearch module in Sourcerer has a tool that allows evaluation of retrieva
 
 A paper titled "Evaluation of Retrieval Schemes to Locate API Usage Examples in Code Repositories" has been submitted to the MSR2010 conference.  Here are pointers to the entire dataset used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study.
 
-Candidate Queries and the Oracle
+h3. Candidate Queries and the Oracle
 
 * A list of 20 queries and the solutions used to make relevancy judgement
 
-Two files in TREC format were produced that store the information on ranked hits for each query, and relevance judgement made for each result. 
-* Ranking List
-* Judgement
+h3. Evaluation Data
 
-Repository information: The repository was created using the Jars from plugins folder of standard installation of Eclipse V3.5.1
+* Two files in TREC format were produced that store the information on ranked hits for each query, and relevance judgement made for each result. 
+** Ranking List
+** Judgement
+
+h3. Repository information
+
+The repository was created using the Jars from plugins folder of standard installation of Eclipse V3.5.1
 * list of all jars used to populate the repository
 
-hn Tools used:
+h3. Tools used:
 * Sourcerer Feature Extractor
 * Sourcerer's Index Creator
 * Sourcerer's Usage Calculator and Similarity Calculator to generate Hamming Distance and Tanimoto Coefficient based similarity information
