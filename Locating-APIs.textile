@@ -1,6 +1,6 @@
 The codesearch module in Sourcerer has a tool that allows evaluation of retrieval schemes for locating APIs. This page lists the resources that are used to run the evaluation.
 
-A paper titled “Leveraging Usage Similarity for Effective Retrieval of Examples in Code Repositories” has been submitted to the FSE2010 conference. Here are pointers to the entire dataset used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. The files used for FSE2010 paper is located in the following folder in this repository: (["Link":http://github.com/sourcerer/Sourcerer/tree/master/research/api-location/]). Given below are links to individual files, and information on other resources.
+A paper titled “Leveraging Usage Similarity for Effective Retrieval of Examples in Code Repositories” will appear in FSE2010 conference. Here are pointers to the entire data set used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. The files used for FSE2010 paper is located in the following folder in this repository: (["Link":http://github.com/sourcerer/Sourcerer/tree/master/research/api-location/]). Given below are links to individual files, and information on other resources.
 
 h4. Also see..
 * "Sourcerer API Search (SAS)":sas uses the retrieval schemes mentioned above, and uses the snippet generation technique mentioned in the FSE paper
