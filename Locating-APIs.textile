@@ -2,6 +2,9 @@ The codesearch module in Sourcerer has a tool that allows evaluation of retrieva
 
 A paper titled “Leveraging Usage Similarity for Effective Retrieval of Examples in Code Repositories” has been submitted to the FSE2010 conference. Here are pointers to the entire dataset used for the evaluation in that paper. We hope this will be useful for others wanting to replicate or extend the study. The files used for FSE2010 paper is located in the following folder in this repository: (["Link":http://github.com/sourcerer/Sourcerer/tree/master/research/api-location/]). Given below are links to individual files, and information on other resources.
 
+h4. Also see..
+* "Sourcerer API Search (SAS)":sas uses the retrieval schemes mentioned above, and uses the snippet generation technique mentioned in the FSE paper
+
 h3. Candidate Queries and the Oracle
 
 * A list of 20 queries and the solutions used to make relevancy judgement.  ["(Download File)":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/candidate_oracle.txt]
@@ -33,5 +36,3 @@ h3. Tools used:
 * ["Galagosearch":http://www.galagosearch.org/]'s ["evaluation":http://code.google.com/p/galagosearch/source/browse/tags/galagosearch-1.04/galagosearch-core/src/main/java/org/galagosearch/core/eval/Main.java] tool for calculating metrics
 * R (to generate plot/statistical results)
 
-h3. Related
-* "Sourcerer API Search (SAS)":sas uses the retrieval schemes mentioned above, and uses the snippet generation technique mentioned in the FSE paper
