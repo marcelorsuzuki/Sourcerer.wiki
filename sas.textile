@@ -13,7 +13,7 @@ Here are some sample queries you can try:
 * open file in editor
 * get shared image
 
-Please refer to this "list":http://github.com/sourcerer/Sourcerer/raw/master/research/msr2010/candidate_oracle.txt for a more exhaustive sample queries.
+Please refer to this "list":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/candidate_oracle.txt for a more exhaustive sample queries.
 
 You can see a running demo in the video below:
 
