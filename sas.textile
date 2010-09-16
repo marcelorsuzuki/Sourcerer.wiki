@@ -15,9 +15,10 @@ Here are some sample queries you can try:
 
 Please refer to this "list":http://github.com/sourcerer/Sourcerer/raw/master/research/api-location/candidate_oracle.txt for a more exhaustive sample queries.
 
-You can see a running demo in the video below (click to open):
+You can see a running demo in the video below:
 
-[[http://lh6.ggpht.com/_uz2ciEUUaeE/TJKALBBX3PI/AAAAAAAACuQ/MXX4AIftWRM/s144/video.png|http://content.screencast.com/users/sourcerer/folders/Jing/media/8a9011fc-090f-4f65-aabc-24bf30e6fb2d/00000007.swf]]
+[[http://lh6.ggpht.com/_uz2ciEUUaeE/TJKALBBX3PI/AAAAAAAACuQ/MXX4AIftWRM/s144/video.png]]
+>> [[Open Video|http://content.screencast.com/users/sourcerer/folders/Jing/media/8a9011fc-090f-4f65-aabc-24bf30e6fb2d/00000007.swf]] <<
 
 h4. few more videos
 
