@@ -1,3 +1,0 @@
-This page explains the structure of the Sourcerer repository. How files and projects of different types are organized in it, so that people interested in using a repository created by Sourcerer tools can use it for their own purpose.
-
-== under construction == 
