@@ -1,3 +1,1 @@
-Welcome to the Sourcerer wiki!
-
-For browsing the source code go directly "here":http://github.com/sourcerer/Sourcerer
+# Welcome to the Sourcerer wiki!
