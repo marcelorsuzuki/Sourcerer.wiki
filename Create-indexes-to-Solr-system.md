@@ -6,6 +6,7 @@ Let's create two **Run Configurations** to run indexer project into the eclipse 
     1. In "Java Application", click with right button and select "New". 
     1. Give a name to "Run Configuration" (eg. **Clear indexes**)
     1. Select the "Arguments" tab, and in the "Program Arguments", put:
+
         ```
         --clear-index
         --solr-url
@@ -17,12 +18,14 @@ Let's create two **Run Configurations** to run indexer project into the eclipse 
     1. In "Java Application", click with right button and select "New". 
     1. Give a name to "Run Configuration" (eg. **Create indexes**)
     1. Select the "Arguments" tab, and in the "Program Arguments", put:
+
         ```
         --build-codegenie-index --solr-url http://localhost:8080/solr
         --database-url jdbc:mysql://localhost:3306/sourcerer
         --database-user [user] 
         --database-password [password]
         ```
+
 After the "Run configurations" created, it's just run it when you want clear or create Solr indexes.
 
 Note:
