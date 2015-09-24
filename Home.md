@@ -4,7 +4,7 @@ To run these projects, import all of them into the IDE Eclipse, and follow the s
 This wiki contains informations to:
 * Extract projects and import them into the database
 * Config the Solr environment
-* 
+* [Create indexes to Solr system](Create-indexes-to-Solr-system)
 
 ---
 ## How to extracted projects and import them into the database
