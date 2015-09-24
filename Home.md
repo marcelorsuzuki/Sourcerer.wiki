@@ -29,9 +29,11 @@ To run these projects, import all of them into the IDE Eclipse, and follow the s
 1. Change the **solr.xml** file with:
     ```xml
     <?xml version="1.0" encoding="utf-8"?>
-    <Context docBase="[sourcererDir]/infrastructure/services/index-server/solr.war" crossContext="true">
+    <Context docBase="[sourcererDir]/infrastructure/services/index-server/solr.war" 
+             crossContext="true">
         <Environment name="solr/home" type="java.lang.String" 
-                     value="[sourcererDir]/infrastructure/services/index-server/" override="true"/>
+                     value="[sourcererDir]/infrastructure/services/index-server/" 
+                     override="true"/>
     </Context>
     ```
 
