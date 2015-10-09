@@ -9,8 +9,7 @@ Let's create two **Run Configurations** to run indexer project into the eclipse 
 
         ```
         --clear-index
-        --solr-url
-        --http://localhost:8080/solr
+        --solr-url http://localhost:8080/solr
         ```
 
 1. Run configuration to clear indexes.
